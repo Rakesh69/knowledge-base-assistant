@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local config and data
+.env
+.chroma/
+.DS_Store
+uploads/
+
+# Node / Next
+node_modules/
+frontend/node_modules/
+frontend/.next/
+*.tsbuildinfo
+
+# Backend local
+backend/.venv/
+backend/storage/
+backend/.ruff_cache/
