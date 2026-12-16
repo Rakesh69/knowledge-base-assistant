@@ -1,0 +1,24 @@
+# Web framework
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic[email]>=2.7
+pydantic-settings>=2.3
+
+# Database
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.2
+pgvector>=0.3
+alembic>=1.13
+
+# Auth
+pyjwt>=2.8
+bcrypt>=4.1
+
+# RAG (LangChain is the primary framework)
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+langchain-openai>=0.2
+langchain-google-genai>=2.0
+pypdf>=4.0
+docx2txt>=0.8
