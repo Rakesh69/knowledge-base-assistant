@@ -22,4 +22,3 @@ langchain-openai>=0.2
 langchain-google-genai>=2.0
 pypdf>=4.0
 docx2txt>=0.8
-
