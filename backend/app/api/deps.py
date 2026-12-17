@@ -81,3 +81,4 @@ def get_session_factory() -> Callable[[], Session]:
 PipelineDep = Annotated[RagPipeline, Depends(get_pipeline)]
 IngestionDep = Annotated[IngestionService, Depends(get_ingestion_service)]
 SessionFactoryDep = Annotated[Callable[[], Session], Depends(get_session_factory)]
+
