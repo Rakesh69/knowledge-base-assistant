@@ -133,4 +133,3 @@ export const api = {
 
   adminStats: () => request<AdminStats>("/admin/stats"),
 };
-
